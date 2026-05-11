@@ -13,17 +13,13 @@
             padding: 0;
             font-family: 'Montserrat', sans-serif;
             color: #ffffff;
-            background-color: #050f1a;
+            background: radial-gradient(circle at top, #0a192f 0%, #050f1a 100%);
             scroll-behavior: smooth;
         }
 
-        /* Перший екран з логотипом */
+        /* Компактний перший екран */
         .hero-section {
-            background: linear-gradient(rgba(5, 15, 26, 0.7), rgba(5, 15, 26, 0.8)), 
-                        url('https://images.unsplash.com/photo-1548574505-5e239809ee19?auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
+            min-height: 80vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -33,66 +29,61 @@
         }
 
         .main-logo {
-            max-width: 600px;
-            width: 90%;
-            margin-bottom: 30px;
-            border-radius: 15px;
-            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-            animation: fadeIn 2s ease-in-out;
+            max-width: 450px;
+            width: 85%;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
         }
 
-        /* Блок з перевагами (ваше фото з інфографікою) */
+        /* Напівпрозорий блок переваг */
         .benefits-section {
-            padding: 80px 20px;
-            background: #ffffff;
-            color: #050f1a;
+            padding: 40px 15px;
+            margin: 20px auto;
+            max-width: 900px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
             text-align: center;
         }
 
         .benefits-img {
-            max-width: 800px;
-            width: 100%;
-            border-radius: 20px;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
-            margin-top: 30px;
+            max-width: 100%;
+            border-radius: 15px;
+            margin-top: 20px;
         }
 
         .section-title {
             font-family: 'Caveat', cursive;
-            font-size: 4rem;
-            color: #004a7c;
-            margin-bottom: 10px;
+            font-size: 3rem;
+            color: #ffd700;
+            margin: 0 0 10px 0;
         }
 
-        /* Кнопки та соцмережі */
+        /* Компактні кнопки */
         .cta-section {
-            padding: 60px 20px;
-            background: #050f1a;
+            padding: 30px 20px;
             text-align: center;
         }
 
         .reg-button {
             background: linear-gradient(135deg, #ffd700, #ffb800);
             color: #050f1a;
-            padding: 20px 50px;
+            padding: 15px 40px;
             border-radius: 50px;
-            font-size: 1.5rem;
+            font-size: 1.2rem;
             font-weight: 900;
             text-decoration: none;
             text-transform: uppercase;
             display: inline-block;
-            margin-bottom: 40px;
+            margin-bottom: 30px;
             transition: 0.3s;
-        }
-
-        .reg-button:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
         }
 
         .social-links {
             display: flex;
-            gap: 15px;
+            gap: 10px;
             justify-content: center;
             flex-wrap: wrap;
         }
@@ -100,23 +91,24 @@
         .btn-social {
             text-decoration: none;
             color: white;
-            padding: 12px 25px;
-            border-radius: 30px;
+            padding: 10px 20px;
+            border-radius: 20px;
             background: rgba(255,255,255,0.1);
-            border: 1px solid rgba(255,255,255,0.2);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
             transition: 0.3s;
         }
 
-        .btn-social:hover { background: rgba(255,255,255,0.2); }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+        .youtube i { color: #ff0000; }
+        .instagram i { color: #f09433; }
+        .telegram i { color: #0088cc; }
+        .tiktok i { color: #ffffff; }
 
         @media (max-width: 600px) {
-            .section-title { font-size: 3rem; }
-            .reg-button { font-size: 1.2rem; }
+            .section-title { font-size: 2.5rem; }
+            .main-logo { max-width: 320px; }
         }
     </style>
 </head>
@@ -124,23 +116,22 @@
 
     <div class="hero-section">
         <img src="logo.jpg" alt="Ocean Dream" class="main-logo">
-        <p style="font-size: 1.4rem; letter-spacing: 2px;">Ваш шлях до розкішних подорожей з Людмилою</p>
-        <a href="#benefits" class="btn-social" style="margin-top: 20px;">Дізнатися більше <i class="fas fa-chevron-down"></i></a>
+        <p style="font-size: 1.1rem; opacity: 0.8;">Твій шлях до круїзів з Людмилою</p>
     </div>
 
-    <div id="benefits" class="benefits-section">
+    <div class="benefits-section">
         <h2 class="section-title">Що ви отримаєте?</h2>
-        <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">InCruises — це не просто круїзи, це стиль життя, що дарує свободу та нові можливості.</p>
-        <img src="benefits.jpg" alt="Переваги InCruises" class="benefits-img">
+        <img src="benefits.jpg" alt="Переваги" class="benefits-img">
     </div>
 
     <div class="cta-section">
-        <a href="https://ludmillaposuhovska_uk.incruises.com/signup" target="_blank" class="reg-button">Зареєструватися зараз</a>
+        <a href="https://ludmillaposuhovska_uk.incruises.com/signup" target="_blank" class="reg-button">Стати круїзером</a>
         
         <div class="social-links">
-            <a href="https://www.instagram.com/reel/DXymS_IiAfz/" target="_blank" class="btn-social"><i class="fab fa-instagram"></i> Instagram</a>
-            <a href="https://t.me/svit_z_bonysiv" target="_blank" class="btn-social"><i class="fab fa-telegram"></i> Telegram</a>
-            <a href="https://www.tiktok.com/@ludmila_cruise" target="_blank" class="btn-social"><i class="fab fa-tiktok"></i> TikTok</a>
+            <a href="https://www.instagram.com/reel/DXymS_IiAfz/" target="_blank" class="btn-social instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="https://t.me/svit_z_bonysiv" target="_blank" class="btn-social telegram"><i class="fab fa-telegram"></i> Telegram</a>
+            <a href="https://www.tiktok.com/@ludmila_cruise" target="_blank" class="btn-social tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+            <a href="http://www.youtube.com/@Pipll-x3x" target="_blank" class="btn-social youtube"><i class="fab fa-youtube"></i> YouTube</a>
         </div>
     </div>
 
